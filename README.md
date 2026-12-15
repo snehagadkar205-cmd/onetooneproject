@@ -1,2 +1,0 @@
-# onetooneproject
-django project
